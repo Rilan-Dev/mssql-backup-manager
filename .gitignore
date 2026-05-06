@@ -64,3 +64,4 @@ venv.bak/
 # Backup files
 backups/
 *.bak
+node_modules
